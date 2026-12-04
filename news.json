@@ -1,13 +1,437 @@
 {
- "updated": "2026-12-03T01:18:06.148531+00:00",
+ "updated": "2026-12-04T03:43:06.728853+00:00",
  "items": [
   {
-   "title": "US BIS New Rules Target Overseas Compute Rentals; 12 Million Threshold Reshapes Taiwanese Supplier Landscape",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzOGVxWVQtSVYtR0VrZFhDbXhlN1V5RnJyWThtLVFyRmtoVlpFT1BURFhkQmpaQ0RxQmtvWkgzMTBKU3JYZUZXcVJoeVJoQVBfTXFkY1JDZEdLbG51MHhodW81ZS15Ql9JNU5xUUUxUkdYMUF4bGc?oc=5",
-   "source": "BigGo Finance",
+   "title": "As Nvidia slips, US and Singapore chip stocks make a comeback",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDNIajhsaWNmdTF4dWxpemVTZU9fTThZcERrRzd3T2NXWm9yREpSZTVpN3J6RUpTT1FhX05OLXN1czBERzlFeGpJcTF6bGJZTkludXBpQXFYdWVaNmRjeE4wYmc0blZuMzUtdHVsbUsxVTNJOFpWRjRmY3ZwWHV6N0tBaXJTQmRZQ3phNTMyMlRsRjY3OWRGNy1MVUdJaUVuUmtmNzEtbnJfdw?oc=5",
+   "source": "The Business Times",
+   "date": "2026-12-04",
+   "country": "Singapore",
+   "type": "Other"
+  },
+  {
+   "title": "US Crypto Exchange Kraken Fined Over Rs 8.64 Crore Under India's Money Laundering Law",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN29xSmFMTGdHOWRKa09JQ3Z6V3NJT0FWYzVma2xWQWZBbHNXaHJDaW1YdXhuendMSXJ2dDA2aklZUWRoLWJKbkFFUTRhYWVNekxqWlBEUko1U25YOC1NR1N5R3VObnVKUGJwVlV3MDdYTm1oNFpKcC1NckNJUU1WWjFkZFRtd0RremVqaGc3LVpJUXpPWVBabXhuS1Z0RUVKcnNFVDB3?oc=5",
+   "source": "The 420.in",
+   "date": "2026-12-04",
+   "country": "India",
+   "type": "Fines"
+  },
+  {
+   "title": "CRIMES AND OFFENSES—FinCEN proposes sanctions against UAE branches of Pakistan based bank",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOTVFQnZUVTNlS2xxakNLTldWU3laYTlNU0hZVU1pMDZGSms3azROZGR4cHgyT1NTaTB0QXA3SHl5ck9SSERTSGpleXQ3dllsMXY5MlQtVUN6Mmp5RVNxXzZPRXg1YU8xV2FZVVpvNndGSmY4OVptQkRwN0FsSmQzMTJLQUtnbHNNTENTcTZLakhIWGhGeWdGdXJaTWg1cjJUZk9VS2ZuTlhPY1p3Wkd6SU03R3pqQ3pMeXFMRzk0SHdZNFBEVDZDNTVUeWtwZ25jeW1JektYRlhjZ1ZiVzFqMDFVSzZ3bVN6dy1uTU5B?oc=5",
+   "source": "VitalLaw.com",
+   "date": "2026-12-04",
+   "country": "UAE",
+   "type": "Other"
+  },
+  {
+   "title": "Bank of Singapore Looks to UBS Again for ASEAN Leadership",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0ZmSE9aVTRPbk5EUTh6QlRaS3VpLU9LZkowRjM1Q09xZkRWa0xwYUpoSmlRLUJXdUpCSnFXaUh4YmV0X1p6MmxHNWhjS0pVYkZPSEtqaWZralM0VXNMQmM0QVQ4UzgxZlN1SVkzNUxEVlVydXJFdlEzcnJVbm5NU2JlQW9qeUZGeTZXMmh3?oc=5",
+   "source": "Hubbis",
    "date": "2026-12-03",
    "country": "Singapore",
+   "type": "Other"
+  },
+  {
+   "title": "Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOend4eFhWWTdkT2hCMDcxZVVhdVdjOFAzbmRnNXJuMGIxaENwdjd2MVVPNEZVaTlxbGkxQ25xSFMwSzRab040WHU2aXN4aVd0YkJUNm01bXB4VHgxMlBNUUJrcG4zR3Y3UE5DR2N1SEYwUXl1SldRckNCVDV6cDY2cFE3ZVAxckg2d3BESA?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-03",
+   "country": "USA",
+   "type": "Other"
+  },
+  {
+   "title": "For The First Time, FERC Provides Compliance Guidance On The Use Of Artificial Intelligence By Energy Traders And Large Loads",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObDhndDNzN2ZCZmFOV1ZGRDU1YlV4X1J2OE5IRVJqNnozLXpWQS1VdnZzMjg4OGxmN2VtczBJSTdvVlFMbjBneUE5VEh1MTV3NVdMMVdvVVZvTElEOFZ6a3JPVDhDSmZoX21tVEt2dkxQcDNPN0NRTFRpLXFUaW1uSmVnNXAzeGpGVlBhdk9ycHN4U1l1RFc2Y1FlMWNETUZWWjNHcEdsWGdzeE82Z0pQNUdmQndtNERPamZ4YUxBaVYzMklsM3pjRTliUDdGcDhVUmxpeWNvcHBCcE80ZTd3Y3RWMnJaLUoxZjJOcXJiSW93VXRSQko0VmQ0alFnX2FSTFNYbDlEbFRWdWdJeExjTml5WQ?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-03",
+   "country": "USA",
    "type": "Law changes"
+  },
+  {
+   "title": "Jared Kushner Sues Simon & Schuster For Big Bucks Over “Money-Laundering, Warlord-Funding” Claims; Publisher Stands By ‘Princes & Thieves’ Author",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNdEJPU01hdDlvaVJ6VmlzTVNpTkJvOFJHN2ZXSHdqQXBjZ3hGTENmM0x3UWZTTmdnd21qQmh2RmFZcnZHXzA3enM5eVV4VW1rYWR5YU0yU3VGbm9VckFrVFQ2aWtabWs?oc=5",
+   "source": "IMDb",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
+   "title": "MOCI raises awareness of e-commerce licensing rules",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1dReFdWSG1fQjNEZVRCNFUwaUlkV3MwUUw0QnVobkc3N01WN0tfckdmWjlzMnBJcEJoVkVkbnNlNXg2THBEa2R2Y3BwSTNRWm4zaHU0aEp1UDVlZ3NvZXEtNUM3dUEyaDU3el84ZmQwbXFTMi1XYWZGSEh6ejVEVjIzNm1oeTJZMFBtYUQyM2FHZTlPb1JNVVpaMG9tWnlPVVg1dzJaQWg?oc=5",
+   "source": "Qatar Tribune",
+   "date": "2026-12-03",
+   "country": "Qatar",
+   "type": "Law changes"
+  },
+  {
+   "title": "Jared Kushner Sues Simon & Schuster Over Book’s Claims; Publisher Backs Author",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtbVdPOUV0akxnbDc4NXJibFNPWWNFeVBmdlRVTlRpSDZrZHNmckdoUGUwdFl2TUFybDdxREMwR1lIbXlVRlV5Mkc2c2x6UFk0TFlSWm5NaDJnZ3huRUZ3SjF3T0h6N1lJOXk0M0FwdmN3OHJxaEYxeDBMc2gyNFU?oc=5",
+   "source": "Deadline",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
+   "title": "Will pragmatism overcome sanctions in Turkish-American diplomacy? | Daily Sabah",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZDhqX1p2U2xtT2NyMDJaWk9adF9lNWFlSnJ4TXFoMUp6cXRpcFphbGQtazBFeEVkcjV2aElKRnd3Zl9pUklRMTZ0RWVMSWNPX0xtdHAyQXBQUFRZVml0ZUpzM2h2S29KMHZSbWNnZzlKbUhrLXZlS3lpQzl2NmNuQ0t3WmZLUGVZRHZnZ25mTzhwTTAxVHZoTHhfMFgxVUxCWXkwbXZNdmxQY1NuQkHSAa4BQVVfeXFMT2Q4al9adlNsbU9jcjAyWlpPWnRfZTVhZUpyeE1xaDFKenF0aXBaYWxkLWswRXhFZHI1dmhJSkZ3d2ZfaVJJUTE2dEVlTEljT19MbXRwMkFwUFBUWVZpdGVKczNodktvSjB2Um1jZ2c5Sm1Iay12ZUt5aUM5djZjbkNLd1pmS1BlWUR2Z2duZk84cE0wMVR2aEx4XzBYMVVMQll5MG12TXZsUGNTbkJB?oc=5",
+   "source": "Daily Sabah",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
+   "title": "Qatar Launches Companies House To Simplify Business Establishment",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMUNmaDNwU0w1WVV2VXhGa3E4Ymo4anBtTkY3Rmo2VXNPVmZfZDlycDZTbDNMcWF0RFhITzRqcWtTZ3d0YzAwZGhDVnc3a2JOalM1bnlkdEhxdXJrZWRYSEI1RzJqcno0VzA5aGx0QUtTRzZRQW50TGZ6cWpkRlVKQUhOYXA1a0h1ZlVpa3FBX3EzRWpPaEYtYjhCYnN1dHVuSXNmMkJ0dF9jZnM1dXBxMjBnM1hZMzNPd0s1d2FLenotUWVVNnNFQkdTVWNYckU?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-03",
+   "country": "Qatar",
+   "type": "Other"
+  },
+  {
+   "title": "Designing Out Deception: How CCPA Enforcement And The 2026 E-Commerce Amendment Rules Reshape Digital Retail Interfaces",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMVdUT2VKRGhzaXpjQ19EbEJ1XzNTaWNBc0ZpeXFSQXJMT1BDU2hoWWpjWkhteTVyeGlrWUlHaHhMaFgzZXpXdkJLTkpXLWRIV2I5dXFJSXRjR3B4aGJxa0ZRRFVBRjZjN1FMUndIWC1KcEwyaUlUbVZWV3UzUzVSbnM3ODBjYjJPWmZpZEYxVEhrLXpfam1hazdrMnJ2cWVFbjh6SjVxNzVscXFmdDNsWUF1Y1FVMmJCN1Ftckp5WVZydE0yMWg2dGRxcDFRMVJnSmstQWNrZVAtZTJZaUJ5U1NCUDBGYjVyclhwMVg1ZzRvYlpvdmk1MEpaQkQ3Q2FvUjNNS09vTTlZc1d0cEhV?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-03",
+   "country": "India",
+   "type": "Fines"
+  },
+  {
+   "title": "BMW’s $23.7 Million Customs Settlement: Country-of-Origin and AD/CVD Lessons for Importers",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRHoxazJRWGc0Ml9ENlBjUmFMUmdrR2FkMXVyUnpmWDlNdzVjbHBOQ2hWZFVRaWxpZU9XVUwxeDFoVHhOdndTWlRBZE5IZjRxUk83aGphelk3RDhORE90WXM2YTF5Nk9TOTlYOHZmR2lXamVMUTZpbmU2NE1HdGpPTHRPMGdvVEk?oc=5",
+   "source": "JD Supra",
+   "date": "2026-12-03",
+   "country": "USA",
+   "type": "Fines"
+  },
+  {
+   "title": "IMO again delays decision on global shipping decarbonization rules",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWgtU0FYeGZEYmFmYlo3VzdpZkdhUXNwOV9yWHJEQllHajByUGdBRzg1XzhpWEVIOENvTmxNTmpuVkNHMWRDb3drUVdpVDRpN3RTRHVvZEJEUGp4blp4ZWxINmJLX0lvWWhKY3paclltRTJJOUZaeUluQlEwcVdGbHpON0psU1BDSG5tTzdQb0J3RWJkWmI0TnBrd3lFZFRkSmc?oc=5",
+   "source": "DatamarNews",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Law changes"
+  },
+  {
+   "title": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1Q1MDB2cVZrMjBWa3dWaE5iczJiV0V6ZXRaLXF1MjY1c2hfSEFrSXlFNXZBYVNURldzZ3kza1pxWW5YUTRSTTRIZzhUN1NrS0JONHpNYlIwakdRNjgtYkxNMFNxcWJpcGhET3NwMExOMXRKakxUTG5YQ1FiSWhNemtYLXQ1MzVPWkV1LU9rc1BCY0VYeVpiSTlDVG9fMHp1d0gxQmJSdjVzemVqTnhYd0JQY9IBuAFBVV95cUxPM0ZlRmZIWDItUEwyX0lULXdGVlNRNmxrWHhWN2VBV1ExRU5Kdml3M0VYZ0d1V2laLTZ2LVMtcTNZQ2tQaTJJM3VSQ01fRUd5SnZuWEg5NEtYSFRubWp1aGlEUnBhdXJNSFZBWVVybTBPZFd2QXNlUndDTlBwTTZ6NmE3cFhCWHBMcE55dHExWDFteUNIT1Q5b3JncWgydmJTSUp4UzZxVmhYUTR0TjAwcFNGUU5KakU4?oc=5",
+   "source": "Al Jazeera",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
+   "title": "UAE Central Bank Finds Anti-Money Laundering Breaches at Pakistani Bank UBL",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPam1USTFMQmZmS1pSM0NqSm9kT2lQZU5ucG41akNBNGhHcFJIWTVSTHVMQXUzMTJjMzhDZ05DU3pHTnhYUVZEa0dJcjRZbnZ1b3RLRnB3bno5X19reDQwa2dybFhHal9WdDFwNUNHeDI4QzVWU1YtSWIwaUxTX185UHZyTldpcVN3VjRJbGdQNzhTUHRjTkxkMFR3VXJDM1ZFS1JvNjE1Mlg3aDVhX0w4UlNNUEg?oc=5",
+   "source": "Modern Diplomacy",
+   "date": "2026-12-03",
+   "country": "UAE",
+   "type": "Other"
+  },
+  {
+   "title": "Elizabeth Warren Says Nvidia's Jensen Huang Faces Two Scandals, Not a Compliance Slip",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTS2s3akhTcGJZZE9Xd0RXNjZsV3JPU3FiYkdNTHpVMnBUbHQyTGJERVdkQnc0bFd2Y0NjR1laNWE3TUlqMzBsVExvNEthZlpsSUp3Mmg2OTVIWWs?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
+   "title": "Qatar E-Commerce License Session: Requirements, Procedures & Compliance - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEhlOEpfWEpQblZUOE9nR0FxdmpuYVBpS2FaSVVwUDBuTktoak5PM0xkVXdSLUE5VjFwbFI5S2l3UUNrTlV1alZFMHBvbE8zUy11WlhFcmJOdURzX2N3RXBGdmwyOWNMNko0Umhab3RzX2JxQm9pTEZYWTQyaGNRMndJZ29HbnpPUkozUGhwSGVJNUZDN0cwQjRLczM4ZVZtbEZ1NW5OLVlVdVF2QWhHOQ?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-03",
+   "country": "Qatar",
+   "type": "Other"
+  },
+  {
+   "title": "UBL’s UAE Branches Face Regulatory Scrutiny Over AML Violations",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUTlNNmh6YTVvXzE1cW1meTJlOW5PLTJTV2s0dlFGTEVfRWlXLU92MHBKV1VVZWpETEdrbWpWRkREVXJFRG1QUzBfVUIzSy1UakdXYm1aSG01cEw1dTJhTkFSM3NxT0FWVWJMcnpCUHBZTmtUdmRxWHFleHJTa0pPNlpmR1lEOVdxTmV2S3NQSnBZX0JYTWZfS0hudHFOMHNfVnNPT3Z0a08wVll3QTVmZTBBRmVMQUh1djd3MGhReDhsVVB6emc?oc=5",
+   "source": "Forbes Middle East",
+   "date": "2026-12-03",
+   "country": "UAE",
+   "type": "Other"
+  },
+  {
+   "title": "UAE says Pakistan bank violated terrorism financing rules",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52eGFteHMxTTY3eGFPREp1LTZjSXRkYTlZOEJHcE1aMHlyNVBmZ18wWnJGaDI1Q1kxV1RrNHBxeUNZeHZnYjJQVg?oc=5",
+   "source": "Roya News",
+   "date": "2026-12-03",
+   "country": "UAE",
+   "type": "Law changes"
+  },
+  {
+   "title": "UBL faces UAE scrutiny, U.S. dollar access risk over compliance issues at UAE branches",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1RQdFlUTmREQjhfTG1CQWxQMG9ROHJCTTlHdllFZ1JYZk9MeHdVcWY0b3hLNVpjRnRUNmdWNTJEX1I0cFR6NzlrYW9vT28zamJ4THRHNDUxLUxqWW5fSFNScnpmaFpFMTBIWElvQmt3OE1uRG1CSWU3Ny1uNmtoZ0g5Rk5QaHkzQ1J3aGdNd3QxSW5UZzI2ZG1B?oc=5",
+   "source": "Traders Union",
+   "date": "2026-12-03",
+   "country": "Global",
+   "type": "Other"
+  },
+  {
+   "title": "China’s Expanding Counter-Sanctions Regime Is Blunting US Economic Power",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmE0VlFWbkQxbElkUHBmNk9wbm94ejlvcWFKOXdNSHZoU3IwVVgzM19Wd0VnbXI0MEN4Rll1UU05ZVMzaEVRd2x2SjQ0bVZ4NHBjRWYwbUlfTTVfOFZVNTNCTHR6YVZoaEZiVW1sQ2s2UE5PS3pmdzM1NzFTSmtsdkNwUURyTndYU09fSl9wZS1ZbjBUbE5USW1Iekd5S3cwZ2ZJTlk5SQ?oc=5",
+   "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+   "date": "2026-12-03",
+   "country": "USA",
+   "type": "Other"
+  },
+  {
+   "title": "US Crypto Exchange Kraken Fined Rs 8.64 Crore by FIU",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR281M0QyQ2hJdnFIejRLOThySmhTT1Vxd3ZjTHJVb3prVUEzcmpUY1Z3ZlczeV8tN0RxWGJseTVFSXh5NVhVNzl2NXRJMU10WE0tMDVBbnZGY1ZDdmZURlJOaXZtalRFNVZpa0x2VkcxNVVPYUkzMTBzYjBFdFFvSzVsN2V0QVdYOXRwWFdlQXdudnZpQktjLUF5c21oU3N5Q3pwWnZOaXNqS2ZrblFrQ2R1SVhFY2xiTFI0MkVXS3HSAcMBQVVfeXFMTTQybFcyTkh4WWJITzE4aXVtSEZPZDljNE9HRTVxZkxmcHRmaXJSQjN6QkdiampERkFoNjQ4ekJIZVpIWlNuYVlScEFfcUdkcnBRaEcxSGZ6OHhydjFhTHU0TlNaWERKSnhDeGFkYkxJbmtJRkpEa25WMkZkWllJa1cxVEhuRHpxaVdrM0tQLUdVUnVEVWdENnE5dnlYWk5ZRHRWSjIzWExfZlBjSUxzX1p1ZFd6QWx6VEZmSy1vMmF3TVJv?oc=5",
+   "source": "Rediff.com",
+   "date": "2026-12-03",
+   "country": "India",
+   "type": "Fines"
+  },
+  {
+   "title": "How India’s IT Rules Enable Algorithmic Censorship",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczJSX3VmbmxVYi02YW1SMHk5S2lkY1ZEeHIxNl9ycGtTYUxrVXZIV3dZTVlEV083Wk5XMHRKWF9NbWFJbHZ6NkpSLUx2Q05ELW43QzJLOVZ4WTlZQ1Q5MFMzVzJsOUU2cEtGc2R2Qk5BOFVoVW9xdGhPUFNvSkN5cmE3a2xZOXcwVHc?oc=5",
+   "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+   "date": "2026-12-03",
+   "country": "India",
+   "type": "Law changes"
+  },
+  {
+   "title": "NGOs urge Bulgarian authorities not to deport Saudi activist Abdulrahman al-Khalidi following final court ruling denying asylum",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYnFnalg4cnlZck9NQkF3WEpVTWVCUEJzdEJ5enZyX2tWOVM0aE9QQnQ4NGVpZVREZVJWZlRvSGRRUkhMLTJibnZfOG9PTVdxeUFHNUZJd1Z4WnJGMF9TNkJUZ1R2OXJBLVFXZDd4T0FTZVFHN1M4c2hrQWhLS0Jaa01EdmNrUEtWb0pQc003SlBmTjRQZU5wM1NlMGxzb3Z2M2VGcHBEUzh5czEteDNWaFFGa0hGVzhNU1FmUTB0SEl2SWNFQWhCZ3RERDN3S3cw?oc=5",
+   "source": "Front Line Defenders",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
+   "title": "FATCA Explained: How US Law Regulates Foreign Bank Accounts Worldwide",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Rak1wRXp6d3cxMGFsSkxNZUl6T04zREZqSkdoT2ZNYTVfNHJUNmtsdk5LN2RmYmVlb042Q3BoLUZjNjE0NkVvNmhMSWJjUU1KeFpkWkktYjVEUjdUWWhKSzln?oc=5",
+   "source": "Diplomacy and Law",
+   "date": "2026-12-03",
+   "country": "USA",
+   "type": "Law changes"
+  },
+  {
+   "title": "Treat agents like analysts: How Asia-Pacific firms use responsible AI in compliance",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHpReWdvMFQ3SVNlalJfY0tNOHp1VDBMblEtMzdDRld3Z3U4RWtSUzhZcTJ5NFFEb0N4Q3N3Rmd3MGhYUEtYeG84ZHZpc2J6MDdncmpJaFRsRE1OMEgxZ2hFTVhnQkRYcTBvMXpnSkpVbmVnaWp5NmVpRURMUUZpV1diVzRrdDc2cDNQdGRiblIzazRaYlFfMW95VG9SMkRtd2JnMVhzQ0NpZnZJQzBVbmNxc241ODF0ZEFxRA?oc=5",
+   "source": "ComplyAdvantage",
+   "date": "2026-12-03",
+   "country": "Singapore",
+   "type": "Other"
+  },
+  {
+   "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wUDhiMml4UDBBaTZ2bm1GVnBucU9DZGFCQXRMOGM5Mlg3QWFOTWJrN1pubHdWclhYRzh2Q3dMdkpnNFNDWE1xN2IybElQZ3I1N0FLajU3dGZKY3hLSHdyVGRrdVI1WDFrOW12dVdzQlU2emQtQkHSAXtBVV95cUxNeU84RHByY3ZEZmN0aTMyNjJLZExGbnRJMU5XSVFqdUQ1cVJKUTAwVVExUHBqNkpiaEl2T3FTTmlDd3dMQlM0eU9IQzhmdFZzb1phWl9Jd054RF9KVkFmOC02ZkI0dTFoODdoUnFBSE9RUlZXWTFBeEdQQlE?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-03",
+   "country": "USA",
+   "type": "Other"
+  },
+  {
+   "title": "Kabila ‘appoints’ administrators in eastern Congo as Kinshasa protests",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbVpRdEQyWC1NQzhscjM2MHFxVVA5bnRxZWxYVTVtNTcyUHNPcnVkcUVmMkd1LXZoajdWTTRxbWNLeE5UZ2dSa3l1QzhldkcybFBEVUx2SlNiRm1GY0daLXVPQTRYZThhdXRlNVBfLUNheEctazZfMmJXdW5WeTM2VTc0R0FXUEdNTGc0ODhVcmRfU1hQaFhPYXBRSkVnUl92U3BNekl4WHkybndtYnFr?oc=5",
+   "source": "The EastAfrican",
+   "date": "2026-12-03",
+   "country": "Global",
+   "type": "Other"
+  },
+  {
+   "title": "UBL's UAE branches to stay open as Central Bank flags anti-money laundering breaches",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWZwb0VORVFqTHRGUXN4RXhLSlVvZXFEd1VqaGo0N19PTzgwcEVQSThwd2xiUjJZM2JSa1h1VUJTWkdQTVMzeHlfSFJrX1dPZ3J6QnlEcVhVM2VnSnNYTnp0TkFONldXMUx0aUU2UVBZTE50TERydzkzdzQtWHJnY002VlRCa0k1R082b1VCUWo3XzFIdFJNaDhwb2pMNElYU1NLamV5bmQ1b0wxWTlSOUFEdENycVR1a1Q1QVBn0gHGAUFVX3lxTE5YQi1wSnpKbWhIckFqbWtTbUlkVXZNdjRuNl9lOEE2WTlTYnQzYjhLS1E2Y1U3OUMwRXhnaFdjT3NqQjg2bnpReVBnLTd0dWduODI4NGkyUGVRRDV2Vll4SFJtVE9zWi1HVXBsZ09lRkZ3UG9HT1dYMkVCNGVqV3lCcm9feTNiUTRibUJJMVFZekhhQURFbkcyMlU3S3FZa3FDWVF1dzlJMXZnbUs2elhEUGNZY1J3cXp4NFU4SXRWSkdfalp5dw?oc=5",
+   "source": "Khaleej Times",
+   "date": "2026-12-03",
+   "country": "UAE",
+   "type": "Other"
+  },
+  {
+   "title": "India Proposes Risk-Based Labour Inspection Framework Under Draft FCI Scheme 2026",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS294dDdCblplZ3ZOTl9nSUp1YVZUaVRIYVFuNm04VkRMbUt2NEIxRUVoSkpuOEhkT3pUYXpkZHZhaVlLT3pEaVRsS3BUM1hJZTJPU2hkVzVYbFFkTUJ3b0owbk1sTjVsQmhBRVY2S1luaHpQQ3FvekNQdjB2NC0waWZkSS1mVWxOUm9ONkVNdkdLWTBRR1JGS0pn?oc=5",
+   "source": "India Briefing",
+   "date": "2026-12-03",
+   "country": "India",
+   "type": "Law changes"
+  },
+  {
+   "title": "India Slaps Kraken With Over Rs 8 Crore Penalty for Compliance Violations",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORUJHbXVrSHNDaW1yUlJSZDdrdDFGdE13WVh6bnlZd2RmQmEzVVpISHVXYkFyMzl2TVlfUjN1NDlocEZhNTFvZE9mQkJmUzhwRjRlTF8zZk9WdGE5WURkcTJjb0Z2OTFIbzlHelhlazBsOXEtTWFHWjRtRTBtU1l4c2pHQzFTUGxnbFFNbERjUGFwcU5TYmVEMDBVbFczU0k?oc=5",
+   "source": "Coin Edition",
+   "date": "2026-12-03",
+   "country": "India",
+   "type": "Fines"
+  },
+  {
+   "title": "US Treasury moves to cut Pakistani bank's UAE branches off from US banking",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51b0tHOE1Tb05nY01PdUdTVXVfV2tmOUc2RjU1YnpfVjM0UE1UbWctaFowWVp2TkltQnNiZWozU1pLMi12RndPQl9pX1F2Y1M4dFJpbVBHeW5KeHc?oc=5",
+   "source": "TOKENPOST",
+   "date": "2026-12-03",
+   "country": "UAE",
+   "type": "Other"
+  },
+  {
+   "title": "Japan stresses 'unwavering support' for rule of law at ICC meeting",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGtickNTUWFZeEFkOHcyM1pMMWwxQjNEa20yYmo1UzlTYVJZa0VtRjN6dzhzRkZ3QkN5RTZfZ1I1VGE2VjJ6X01CNFlkaXpVOUdpRkpMdVVFRFEzcXJJXzA5OFFfdUZpaEJyaEltVUxlZ0ZBVUM3YndRcFVUbzYzODVkNXFkT0RMMkhIOHVvQldyZEU4ZS16WjBxRDZmdTRhSXQzRmg2dnpkQQ?oc=5",
+   "source": "A News",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Law changes"
+  },
+  {
+   "title": "Tightening anti-money laundering procedures from life insurance to crypto assets.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcU1HS2o1TTBVN0Z3OUIwenZ1dDU1Yjd5Nmx6eUEtTUxlMlZxRVpUSEtROWxEZzZ5ODB1eExHOG5xdW00cnhQX3hlQUhxSVhGc0Jtc1FWYjhkdWxOM1hLTnFRZ1hrV2hOc21zWUpHMy04NDNyaUNHb0FlNmJBZ0U2Z3QzcGg5SkwzaVVRS2NhbTVLMTI5dXdURlNwV0UxbjEzWFE?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-03",
+   "country": "Global",
+   "type": "Other"
+  },
+  {
+   "title": "Cambodia seizes 3 vessels carrying North Korean cargo in violation of UN sanctions",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ21ON2V6b1ZIcDBYeUJ0a2pfUnZzU19GcllQQnRpOWlSZk9BU1J6Vk1jc1I4WU5DQTlvQjFVcFc3cDhGUm9hMS1zcko2NFQ1SGZPX3RLUWpoWlJ4aTFmTVhPajdRV0NxT3pzZEgxNjlrXzd5SG03MUpOWDFyWUtPZ3c3dVVGRklFYVY0Q2djSXVBclJpaF9JcTJnR05pdGY0NERZVGVR?oc=5",
+   "source": "Latest news from Azerbaijan",
+   "date": "2026-12-03",
+   "country": "Global",
+   "type": "Other"
+  },
+  {
+   "title": "257 probed over scam, money mule activity; youngest is 13",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeU95NWstNmF3VEllbXRaMl9sajEwVTBnbmlnc01zbEFtb1liMFJqcUN6VVVVelNUeXYybm5oTDRYN1NWX2VBNGtjeU1aaHhmbjhQamY4R1c1eUpqbmZPM3R2QWJ6VmhORGNMN0FFd0wzUnl2NFVqclRNU2dFSE5raHZxRExQNzBTM3hIaW1tZDVVc29saGVJaV9JYTg?oc=5",
+   "source": "联合早报",
+   "date": "2026-12-03",
+   "country": "Singapore",
+   "type": "Other"
+  },
+  {
+   "title": "Gold buyers raise concerns over making charges, payment practices as MoCI warns of fines up to QR1 million",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTzl2MGdBWnRYeFlTZnZlQzlBTi1pT1p2V2tjb0c1UWs1RTVRbFgwUE56TkJzV3dqT0NILTl6ZVduRTc5OHpxUE9ldE10M3JRLVhwU2V3LWNmc3FNcnJzbDc2LXBkYUQxM1EtU3J5Wmp5enh4cmNUNmRjaW9Fa3pDWTFMN3lGbTM5YnFhNXJSRVNCbk1JTm1acFpkcWdVeW01MjdOZEY0eVpZbGxEaTEwYnRlWkFPT2RHVUoyX0VCLXhMY1FyQ25ZNUJINDV2LVpoRDNNeGk4ZmFqa1d3TkhMeW9YVl83RlV4SEE?oc=5",
+   "source": "The Peninsula Qatar",
+   "date": "2026-12-03",
+   "country": "Qatar",
+   "type": "Fines"
+  },
+  {
+   "title": "Awatif Al Khouri on the UAE's 2025 Money Laundering Law and the Directors It Now Reaches",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2w2LVFta0JsUGRpdWpqNGdrZGxYNG1PTGlxcUFraXotakU4NU5qZmRTRG5LbWVYUVVDRnowMVc3d2wzSXJxT01Ta0FlUkQ3eDU1em5kQlZ4WlFLc3ctVEpUVVdvd2lwb1JhSUdRV0RJQkZ3b2RpRUhXUTF2THp1UUlnVlhwYWh6SUJmMHNPMGtMMkpWdWNoVjJqM1BvcTJkZnpkcDZPdG84cEY1N1VsNjVsSF9ocnRC?oc=5",
+   "source": "menafn",
+   "date": "2026-12-03",
+   "country": "UAE",
+   "type": "Law changes"
+  },
+  {
+   "title": "India’s FIU Fines Kraken About $1 Million Over AML Violations",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZNFlUQ05yOVRjLXJsU0FTZHhLb1VFNmd0alRSeE5IcGFEdDhLNUEyM3U4eEE0RWFDMGJBMGlRajRGSk9kcGg2SWNxaEJrNTBCbEtVVWFMQ1l6UE0?oc=5",
+   "source": "www.tokenpost.com",
+   "date": "2026-12-03",
+   "country": "India",
+   "type": "Fines"
+  },
+  {
+   "title": "GCC condemns Houthi attack on Saudi capital",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tNXYxZDJNblNIeDRvX2JOd2pGdklWcWpsWFVjN0NvblgwbGZVMlFhb2NfTjVVcUM4UGFKMXo2QktaUFVxYkpoU0lCNUpkZk1Ia2c?oc=5",
+   "source": "Iran International",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
+   "title": "Fifth Circuit: Not Every Compliance Complaint Is FCA-Protected Activity",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUnhRVjN0X3JvdG5XaFIyMGpGdWRQNi1zS2czNy1rSnM4ZDE4VGlZZFpOQy1hUFJwVW92RVBneFFYWkRYcEVZaFpPeUdKamtZVmFPaXRlN1BURzFEOHFydmotb21scEstU2JZRzBuQ0VEVTNzQVlnX2N0SG1sZHRrZlU3VnUydnFUMlFENUxFNjFGSS0tVEJ1TGg2WFM5V1dZVDJDZEZWcTZVSXVHRGo1V01qT01TbHJfbFZiVm5fWjhlN29RcUxPSXd6Ukw3T0lv?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-03",
+   "country": "USA",
+   "type": "Other"
+  },
+  {
+   "title": "13-year-old among 257 investigated for alleged scam roles in islandwide operation, Singapore News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRktuQ09JSDJwQngtVDRoeFQyZlc0ZFo3WjdsNllGUjBXV3FDRXppaTQ0YXg3Nmw2c05PMTBWOFZZZHpONTgtVFdsVWw4MWdoQlZQQWdmaXM2Y1R0UDlSTU9GZEVtdmRMNm9TWEszWHczODJycjZCX1RwMk5lS3UxQmE3UW80aXFYMEpfXzlXRnlLRWJBV0xIM0kwQzJiZUhidUxWclBlRXJjdld6?oc=5",
+   "source": "AsiaOne.com",
+   "date": "2026-12-03",
+   "country": "Singapore",
+   "type": "Other"
+  },
+  {
+   "title": "13-year-old among 257 assisting with scam probes; victims lost over $3.8 million",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQckxiMm5HbWotTGVPMDhXc1ZibWIwNXl2RzFBUTBWY1B6bFNsclg1VEM3NEs3VTRBa2VOSy13Z2VQZkRLQVI1Y29veThUbHVMU0xpU0kzYVhBenloVU11SDZJTjk4RVlYTFhWcmtYWnJBWHRZNHhTQjB4MktSWGhTd2plMWlEMDlsOTBYZE5jSVBCU2xSWlZnWEtXb3NnZ3N1VF9WT2JpQTVzN0Q3T3p6d2hmZFQ2LUs0WXM2bDJvU1hOT1MwbU0tWXdxN1hyMXlMRWZBTw?oc=5",
+   "source": "The Straits Times",
+   "date": "2026-12-03",
+   "country": "Singapore",
+   "type": "Other"
+  },
+  {
+   "title": "India’s FIU Fines Kraken ₹8.64 Crore for Anti-Money Laundering Violations",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONE1jN2ZNSkpGUGl4WjZldGJrdExwWTdGMWFEanZhVTNpS0preFpOa1VNdkdsOWJmb3ZLc2VCZXA0SmtmOGtwdi03SW1TTW5vRzZkVnRHR1FLc2I0cG44b3pNeEZkNHBCazNKdVI5U1BUMWFUUEsxWmk1V3JSRE84RkV2Uzc0ZEJoQkNJUUxQbU5qa1R0LUxkVkRMSV94OXNnU3AzY1NEYnlBLWJLQVVuUU9Xal8?oc=5",
+   "source": "The Crypto Times",
+   "date": "2026-12-03",
+   "country": "India",
+   "type": "Fines"
+  },
+  {
+   "title": "Govt notifies income tax rules 2026; new compliance regime from April 1",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGJFMW9XLWZPdXlLTlA2eWNwQjBtbjYzRjA5MmVxa3pLREZRZ2VhU3VpUVZ5MS1hanlfcEg4R01IZVNZWm9zY3NmZldHZ0V6STV5OUR4WDM0VDFSN0ZLMTQxeHRBVGVWbjEtNjlVVkZVUXk1Unh4ckQyYkljMEt6elFaZnJ4eUF3RjFsREp6aTFGR1ZGSzlzVlFGci0?oc=5",
+   "source": "DD News",
+   "date": "2026-12-03",
+   "country": "India",
+   "type": "Law changes"
+  },
+  {
+   "title": "Pakistan’s UBL bank launches probe after US claims Iranian sanction evasion",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3ZHODRvQzNRUnREQWlzSS00b2NQYm9od05HRDhHaWtCazNDZFowQ1l3d0VXZl9hRmtlSDZDWk1oazBTZFRXRTZxVGg5NmphcnNKNDFrbE44aG9aakVJdlVnZGJ0QVlhc2ZIUG5zU0lUQWdVc3ZNbXA4czR0VVJWYzRyUUNNRkZpczlyRWJYOG10Q204UnIxQS1ub3dEcGsySkZROUt2aWtKbW9KTC1R0gG3AUFVX3lxTE13VDBsQUZJREtPLXJnRTMwNUxZTzZ6SUJxUHAwMk95Vl9KWWh5aHV0N1o2QldjbjZXS21LUHloRXE0U1UwRmR0QkJtMzBsVXUtbHhwOERZTHJ5dFpYNE1sLWY3XzE3MGdlTFpQWjMta1UtWDJXNHAxLWphMkNNb25MdXdhTHhQRlE3NkxBVjc1emhOYUZ5ZkRpVTB0c0hORUhueS11OEkwbks2WVB4OEdHMGhHSlM2OA?oc=5",
+   "source": "Khaleej Times",
+   "date": "2026-12-03",
+   "country": "UAE",
+   "type": "Other"
+  },
+  {
+   "title": "Saudi Arabia launches online service to extend stay of GCC-registered vehicles",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFVwVFl0czRxeGw5eV9xdF96MXR3WWxDYWZFZ3VRbUs2elo2NGVKZ2pfOUxMT3phYWRQMjJKWHlCTmpFZXJ2LUJsV3RjdE5ENGFYRFZKRG4yY1NNWkdiaUZKNk0xLUU1SFVUT3VmNzlGMXlLQ1M5NE1CSTl5ZzY2eE83U3JWQzlLQlZfenpudjIyZTN5UVFaNXFxQ2pxdmRQUFJad2h4WEY0NmhJMUVabm9mRDZINzRwOW1pQmtPTXFvejhyaEpZ0gHcAUFVX3lxTFA3NHlwYXNkNlE2cllGV0JJbUtBeDhmSmZJRk5JVW5La0xoU3pYYS11U2pMSGJoR2xIcDZ1bThjYUduY184akRvc1BkR3RfdzctQmJEbnRWNG5IVGQtZ0JNNXJncV9Fa1ltamJqWUFpSXhrZ0dSU1h5aUV5ZTFlaE5EV1k5UFlDSFdhODJ2R2NjU1pnempmcURCdk9uRVpyOU0zSUdELVF0dnM5dmRBLXBtcXQ0MExsYmxzOGhwWndxN01SblVTTzZzdlZCcU9VcGpTYmgyeldXb0NhWjk?oc=5",
+   "source": "Gulf News",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
+   "title": "Trump wants the ICC to change Rome Statute rules: Why that’s controversial",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWhMSGprVVBHU3BodFBrZ0tteWdfcDdISnZfRk1reGh2TXExcXFscnRFeFllZjZiOXp3cl9NMWpuOFV4eGs0ZE5Nak9oT3NsR0EtbjBOMXR3ODRuRkdrZ1plal8xUHlxYW9nZW9hcEhCWHZ2MUNZVldRb0Nwak15TE5sTHphVmdVUno4V0xVR1dpbnVpb3BGTDQ2QkhEV3hPamtFVTBVQkYzcm5NS2VRdFViOTRDbnBs0gG4AUFVX3lxTE1paExIamtVUEdTcGh0UGtnS215Z19wN0hKdl9GTWt4aHZNcTFxcWxydEV4WWVmNmI5endyX00xam44VXh4azRkTk1qT2hPc2xHQS1uME4xdHc4NG5GR2tnWmVqXzFQeXFhb2dlb2FwSEJYdnYxQ1lWV1FvQ3BqTXlMTmxMemFWZ1VSejhXTFVHV2ludWlvcEZMNDZCSERXeE9qa0VVMFVCRjNybk1LZVF0VWI5NENucGw?oc=5",
+   "source": "Al Jazeera",
+   "date": "2026-12-03",
+   "country": "Saudi Arabia",
+   "type": "Law changes"
+  },
+  {
+   "title": "UBL says internal probe launched after US moves against bank’s UAE branches over Iran-linked allegations",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VVGJfZXk4dHR4dGxGdm54VjBrTDVVbVI5YWRfYUJkRXR1VFdtTzBDQXFleDFFMTE5Y3VBbTA4dk5jU1dVQlZobQ?oc=5",
+   "source": "Dawn",
+   "date": "2026-12-03",
+   "country": "UAE",
+   "type": "Other"
+  },
+  {
+   "title": "China central bank keeps supportive stance as it assesses AI risks",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajdTSWtHeGFIbU5rbEQxNTAtQ2M5R2dWOVB1SUIzVHFvdzhCdEhoWU90M0doa21NeFQ4dnhNNTNOMTdDaExjZXRmT3B4LTRxY001ajA5b3ZjYkRudmsxMGZhREt4NUhBNVdCaDVqZ2Q2ZGdXTnJodEJ0UzNJTThLWDRlUWh3eGxpcGs5RkhCNEloUWc?oc=5",
+   "source": "Traders Union",
+   "date": "2026-12-03",
+   "country": "Global",
+   "type": "Other"
+  },
+  {
+   "title": "DayOne Data Centers cuts ties with Megaspeed unit in Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHRrbHdRalRQSndlb3VjUTNlOEF4UkFJUDRfTlZ6RndIbkpjS093MWYyaHBmdE82WVBBWFV2emtXZmN1d2VmYlBTTFMwcDB2TXpVOXB2eHBiSkNITUc0YW51SU9BSkFuYkM1Vkw4ejBXUnlMVE9pTmRYUVlUd1VzQTBBLUNoak9jdzAwdA?oc=5",
+   "source": "Traders Union",
+   "date": "2026-12-03",
+   "country": "Global",
+   "type": "Other"
+  },
+  {
+   "title": "Workshop on Countering Online Scams Organized by UNODC in Coordination with Japan, the United States, and the Republic of Korea (Results)",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sUFNGT0NSU21jUzVOLS1LOF8yWkZ4dmd3dW5zTFdXbU5WQk5EVXVEejBvTGpfYmc0Sm5obXMxTVU3WFpnTzVwd3ZuZktIVWkwQ09rWl95T0NFMWNoY2hGWGpNOUJEWTVrc014SzFnMWw?oc=5",
+   "source": "Ministry of Foreign Affairs of Japan",
+   "date": "2026-12-03",
+   "country": "Global",
+   "type": "Other"
+  },
+  {
+   "title": "Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHBHQlRjZjVqTVVyR09fT2VSemdCNmVkeXFSRlllRE9oLTg1V2pyaDZQVnpPRHpXZ2hwQW01TUd2Z1hzRHM2NjRXeTNJWTR1b0tVbGdIa3RUeWNVUXp6cG5EaEhJRHBBTk5OX04tSWduTlVhZmE4TUxKWHN2dnpMXzIyYlMwcndONzlSRUNXdWJyNXJrWHBDclVwdE9RcWNXeGQyTExFREI1eFJLaks1SnBjMzhyR21VN3c?oc=5",
+   "source": "Bloomberg Law News",
+   "date": "2026-12-03",
+   "country": "USA",
+   "type": "Other"
   },
   {
    "title": "U.S. Treasury Sanctions UAE Branch of Major Pakistani Bank, Alleging It Helped Iran Evade Sanctions",
@@ -18,9 +442,17 @@
    "type": "Other"
   },
   {
-   "title": "US cuts off Pakistani bank branches for Iran ties",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUJNeU9aV2s4T2VhLUotTzdVenVNZkJmSUd3VjRFOW9PUWhzbXhQR01ZbTdKS0dGalhxU3NHd0pJLUFidmxkcTUyYWpLbnluZmdBV0oxTlFxRlhSYjJFZlYwMEVUbjFiR1pNMmxFeGRXOHVlcmpQdmxodmFnRWtKY3VuSDZvSzRJYXp6TDdLM01kUQ?oc=5",
-   "source": "Global Investigations Review",
+   "title": "US Proposes Dollar Banking Cutoff for UBL’s UAE Branches",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMEJPcE9xMUV2aHpnMWFGMHNVbzBSQUxTN3RrVzZEOVRNUjhKeUwtRnU3RllCZVlGQnk0TE1zVF9OUGhxa0MxVjFxVWlXbTVQaXJfNmxNYmV1QnBlNnJDMlFwS0I3TkhwT0lJU25IZG1VeExhdkZLQlI2M0xZS2wwcWtBc21VVnk5eWZGNHdjUHBjZ0dDb3I2N2lLQVM2UWM?oc=5",
+   "source": "The Defiant",
+   "date": "2026-12-02",
+   "country": "UAE",
+   "type": "Other"
+  },
+  {
+   "title": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5",
+   "source": "Reuters",
    "date": "2026-12-02",
    "country": "UAE",
    "type": "Other"
@@ -31,14 +463,6 @@
    "source": "Yonhap News Agency",
    "date": "2026-12-02",
    "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "US Treasury moves to cut off UBL's UAE branches over $775M Iran flows",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNV9BMVItOWc3alkxOU80T0FxMUZFZTM3MnhQdXlGRHpTMHlDVHJMNDdwejAzYkRpMVNKbl9xMkRmRmtrYzhCZDVYWUk1NDU4VzUyQ0JuN0R5andoMlQzd3Y0akwyc0Q2aEp6OWlOME9QY1QxMmRSTl9jZXV2YjMxV19WWFlqaFM5ZUZnakVwZUhEZw?oc=5",
-   "source": "MLQ.ai",
-   "date": "2026-12-02",
-   "country": "UAE",
    "type": "Other"
   },
   {
@@ -66,12 +490,20 @@
    "type": "Fines"
   },
   {
-   "title": "Nigerian National Security Adviser, IMCTC Secretary General Discuss Counterterrorism Cooperation",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QVGpCNHk2OUM0RlYwcGtmTnpKTm96V1BXalNpOGRTdEFkNDJrMGYwT1NvVGkybTM5MWhuSERTWUZPalBHU1cxYWJn?oc=5",
-   "source": "وكالة الأنباء السعودية",
+   "title": "Why WhatsApp resists India's SIM-binding rules? Government sets December 31 deadline for compliance",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM2cyMjQ0MEVEdDI0QXVLQXhfWl9raWJBLUoyTTBEc3RNNk45V1BBNHlZRkVoSTNtMV9PaFlHZzVlRElTeEVXck54ZG9LRkk4V25TUmpsOUZKSEhqUGdoSG9JVEVmbW45R2sybENpdWM2NE5JR2ZmNUxCMlB5azMtRHo4alJObUotVTQ5NE4ydU1iaWU2ZHk1R2tuRVZZTFZHNWRFN0ZPNjBwSERmZXFmRnVlTi1jYldjNGlmY0V6RGlQTUxLdmlFNHJLcVZZR013dUZaQU9aSWFzTmctbmVDY2x3cnBzQUY10gHuAUFVX3lxTE0weTlpakduS21YMEh6czk5cm9SbmRwdnkwREtma3RERTNvUHBFQ3NCUUpfV3JPWUNPOWtqYjFmVnZLSTczTXYycV9VYy1lbTlkRWtwVDJ0cnlOeU9yT0w3TGRxNHJZd1ZOR1hVZ2RlWVM1T1NjajFodmx4NUdwWlhTYzl5S09xcGxvOThvOVhiNGN1czJsaTNDZGZLbi1kbDZVR25Zb3V4U3pjQURjaVVoNDRhd0s0RWN0MXdUdVFfNG91NlV3SmdRTVJtRnpTX0JtbmpWYm5fa19iYzN1WnZwbWRKblZCUzItM0pxVHc?oc=5",
+   "source": "Livemint",
    "date": "2026-12-02",
-   "country": "Global",
-   "type": "Other"
+   "country": "India",
+   "type": "Law changes"
+  },
+  {
+   "title": "Legal Review Finds No UAE AI Law, Yet DIFC Rules Apply. The AI Governance Training DIFC Firms Are Buying",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWEpleDNsSGlzTk9YekhXZVQxN1Z2cDNyRnBnMUNJekZ4Nzlja1hhbE5VOFR0a0JEWWJrWjYzVC1QblJFYm4zRjFZWGZ4YmVla2pfcWxaVUhJWEVLZmdWWG5lLTZuZzE4bXdYeFhKdTFqRXBaRkM2RXVtRzg5LVQ0d1BrY3JJbUx6N2JXbFd6UHNPeE1XWm0xcXFTeHRaUmNvMmVRSjYxWjdJNE5zUGxzZ1ZQVktZSmtrVVo4SS1STHJjT2RjT005UW5pYkk?oc=5",
+   "source": "AICERTs",
+   "date": "2026-12-02",
+   "country": "UAE",
+   "type": "Law changes"
   },
   {
    "title": "Lashings, Sanctions, and Hypocrisy",
@@ -82,36 +514,12 @@
    "type": "Other"
   },
   {
-   "title": "AML Regime Weakened by Beneficial Ownership Rollback, Global Watchdog Finds",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONXJSUkJfM18zaHF1a3F6NFRZWVNQN3N0VjV2clNZMWJtUUhVLW96RXBCS2tIMmNiRGRUdWU1VGtLQ3VUZGZVUVlLN3R6ODNwVkd5bzNxY3MyLWR6M3FtSHVhdDcwNloxZS1iTFRmRG9sSjZxNTM0UnE0d0xZdEJpc2cyTm81dWlKM3Z5YlR4Z0I0SEh3em1XNjdTaVlMaWlVMjRsNl95UVRrWldlcWdIR0ZzNzhrU1ZTZGFGTkNob0U1WnM?oc=5",
-   "source": "Law.com",
+   "title": "U.S. Treasury Proposes Dollar Banking Cutoff for UBL UAE Branches",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrb1NIMDNLYXk0V0NiSFVWOFpKSjZnbEJEaGhnay15VC1FVUlhVjFGMl8ySzZOeUE5ZFUtTmhaUUdlVTR6aHdraDRYYXFoeXg0QXM3S1A5RzFXWmc?oc=5",
+   "source": "TOKENPOST",
    "date": "2026-12-02",
-   "country": "UK",
+   "country": "UAE",
    "type": "Other"
-  },
-  {
-   "title": "Turkey considers deploying its S-400s to Saudi Arabia in bid to unblock F-35 order",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zcnFGU1dBUThZMkdnRVFlSmdLM0hxQ0tqek9yNVNpbEJtcGlVZU12bWVMWHlkdUkzQjBvcVJkeG4yYWdYOWhqQXBTR3ppZjFRcXFzVTkwOVp4TzNEZjJzRXpHTzA0RWtwang2dXpMcDhiQWhMLVNkNXhOajhKZw?oc=5",
-   "source": "Meta-Defense",
-   "date": "2026-12-02",
-   "country": "Saudi Arabia",
-   "type": "Other"
-  },
-  {
-   "title": "Winter storms flood Gaza; Trump expected to sign sweeping permitting bill; ICE plans to surveil “all social media”",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLTBvLTNqbXdsX0ZvcmZLcDJ6cG1PVnZiTU50X0JOVkR5SmhUQU1FZjJhN0NNOC1BRmQ0TU5lZFVlckdZNzBXbDlfbWN0VDB5Ym53R1RRR0xzTDBSQ1VxeFRwWkRzdUk0MlZyTEtVbVRWRE5FdGx1ak05TGd4ZjQzeHpxc2g?oc=5",
-   "source": "Drop Site News",
-   "date": "2026-12-02",
-   "country": "Saudi Arabia",
-   "type": "Law changes"
-  },
-  {
-   "title": "Global Watchdog Raps US over Weak Beneficial Ownership Rules",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXlkR2V0aE5OeVg4dVNuZXVuZldsR0sxcVhlazBncDJrRWJCU2NwOXh5Z3BDaDdkdjlNTWJFNEgwRnVYQXRrZFBXT3VrTTE0MzUxSzlCZ2w2cUNUdWY0N0ZBT0xXdEJBRGM2dE5PeW5ZUUNFUXNOQ0JRZk1GT1dSOTlIZVhic2hkaU1ueDU0M2h6Y2JG?oc=5",
-   "source": "Organized Crime and Corruption Reporting Project | OCCRP",
-   "date": "2026-12-02",
-   "country": "USA",
-   "type": "Law changes"
   },
   {
    "title": "Four African countries remain on global 'dirty money' watchlist in December 2026",
@@ -130,36 +538,20 @@
    "type": "Fines"
   },
   {
+   "title": "Trump Declares Syria Eligible for US Military and Defense Aid - Enab Baladi",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWpfZGVYNEJlTUpzUWc3bFY3NFhndllXeC1Eb1c5bDR6cDZ6Z3RKc09oNHB5UG1yVWV5MExtcGVRNG13VGZPVi1lVXd0MkVhVnFVa0RHQWhBci1jQk9qeklYQ290aXdUSjRjOEJ1Y19rUS1zdjduZ2IwVTJpeDlzTWFtd3lRVVpzNEhFY1VOR2RXbTl4N053eVdPcEV2S2YxdnYyd1hzdVI4YzVxNXhv0gG0AUFVX3lxTFBETDFaQ0k2TGdrZ3VWV3dRNHFncExSNUZnR1F4QVVUN1FDTDhKaFRIRERMcm9uck5XczZmaUQ5WFZheW91RmZaSzllRXMtTmRmMlBRTndZd0Ztblo1WVpqQTk3Tk5BVVZlVWlOTk1IQmZrcktncUtpc3lhME5FLXhUV0FDbi1kMWNnX1cxRzJkTjNoV0gxTUJRMWdIcXJMaGtqQllqSHctb256eFA0OGw4S05BMQ?oc=5",
+   "source": "Enab Baladi",
+   "date": "2026-12-02",
+   "country": "Saudi Arabia",
+   "type": "Other"
+  },
+  {
    "title": "Digital Personal Data Protection Act, 2023 Phase II Commences – Less Than Six Months To Prepare For The Core Compliance Obligations",
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSnJ0NVF4TjZJMFk1VHJEaTRZWnQ2ZDA2M3QwYm00S09PaFhkWldhVkFKRkc2NHpWeEk0R3dOQ3NOTzh5XzJIVDd4M1Q5Q3czeXhaNTEyaXpwdVJ3NjltUzF2OWQ0WFlubDdYU2R2dVA1bVQ3eWthdDE0TXF3S3p6RXk5NWRzLV9tbXdMUTNQcjhXVjRidXc1NWVnNDh2X2pvV0dTTDJ6OEZVQlp0VUtkOGhYblZETWFKVzlmTUtOSGFJalVwM1NDa0pWR2ZFWTBEU2FKclh0T2dJNWNNMlhsTElIUUpFR1hpbTV3UmZYSk9mN0JKSFRGYkhvS0gtWERLS2FKOUxJeE9fQ1dj?oc=5",
    "source": "Legal 500",
    "date": "2026-12-02",
    "country": "India",
    "type": "Law changes"
-  },
-  {
-   "title": "US Treasury Moves to Restrict UBL UAE Branches’ Access to Correspondent Banking Over Suspected Iran Finance Links",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rZV9yR0hwcUtPYTA0YmxxMG1HVWJRQVczczY1cEhNX1FtTUhhYlR4ZGF0NUxQc3Y0MUxrMzdnNlFncmk0WDhiTVR1V1Q4VWJTNl8wXw?oc=5",
-   "source": "bloomingbit",
-   "date": "2026-12-02",
-   "country": "UAE",
-   "type": "Other"
-  },
-  {
-   "title": "US Targets UAE Branches of Pakistan’s United Bank Over Alleged Iran Transactions",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaF85TnlRdTIzSzlWcVg0Zk5XMUYydlR4Z045a0F3akhiVzJDdGRwU1VncFQ1YlRWV1FiM0ZNVWRCdmoxODZvRUtJSFNELUNKUm5yMThybExtVUNaZ2MyVnkwSWN3c0FOUGVqRVNLVldMaU1xaUNCb3I0UGktalRObGtKbjVRX0hhZmtTbzBIbl8ybkdpUHFfMUVMeURvTGJjN2FDV3k5SzJiNmlkY24tYlZkVk9mN2JvVGc?oc=5",
-   "source": "Modern Diplomacy",
-   "date": "2026-12-02",
-   "country": "UAE",
-   "type": "Other"
-  },
-  {
-   "title": "US Treasury moves to block UAE branches of Pakistan's UBL over Iran transactions",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VmNKZDRRZFhLMFBvV1lYSXNfZkZTUEVYSGFvako0UE5pRGtsS1N4T2ZwR3ZRbzNfNlo0TXhFQVd3Sk5Cdks5MFhaalNXX09lMV9LQzRDb3dZd0RkZVFv?oc=5",
-   "source": "The Jerusalem Post",
-   "date": "2026-12-02",
-   "country": "UAE",
-   "type": "Other"
   },
   {
    "title": "Financial Action Task Force flags U.S. money-laundering gaps",
@@ -170,28 +562,12 @@
    "type": "Other"
   },
   {
-   "title": "Oil India Seeks Waiver of Exchange Fine for Board Non-Compliance",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFRSSFgxZjBheWF3MDRzWmhxVmg5akJwM3pPbDhGYkNIR2dJdlFkVFFmSF94Y1BYWE81cDFCY0dibXc4SG1yM2stYnc5emtSbzJUbHZRS1NOazNIeko3LUdLaW5XMUZJcUNKTlFjN3FBcjVRbkRFcGpLNTlwdnVPUUtxWElrNk1XcTZMM2FFckxwa0pjS2ozTnRjLVJkOEZpMnFYTXNkdGRHVjJ4VjNJZEhXblllMkNV?oc=5",
-   "source": "www.marketscreener.com",
-   "date": "2026-12-02",
-   "country": "India",
-   "type": "Fines"
-  },
-  {
    "title": "ITW Asia 2026: Can Singapore’s infrastructure keep pace with AI demand?",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeW1YRmQzbXJjbnpRcFpwekpKSnpGWGJfQVBybnk1cHRYQnVIZTRsU19ncFRGU0pvQUFhSmYySXl2eV9Rd05fMUxOTzBLQmI0eWpkbmx5ZW5fbWVaVXJDMXhFdWliQjZXdUhLaUh6SVN0amJtVHQ1NXNtUlBxS290NHduRXQxTFczbkxVQm1NVFhISWJ4U3lqNjI3bWNMYWF3RW9J?oc=5",
    "source": "Capacity Media",
    "date": "2026-12-02",
    "country": "Singapore",
    "type": "Other"
-  },
-  {
-   "title": "Cabinet approves changes in FDI rules for investments from countries sharing land border with India",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUwya2VHT3VGaUlZOE12bVlHY1NvVTFjSXRiUUtfOFZuaGFXNl9meVFicUh5N3RxbkNtZGhFS0xMUjFsUGI4UGVkQjRiTmpzc2Vpei1vSklpbnVqTGpfZ1RaM29vbUMyVS1LeW9ZdDc2Q09zeXJmeFJFbmU1ajh4RENucW5mV2dseVNhaW1QVGJCM054NjZFOGtTN3ZwczZrUmV5bVIwYUVzR3NZdkhzNGwzcmVpd1J6Smo4Mk9ORFdPZzg?oc=5",
-   "source": "DD News",
-   "date": "2026-12-02",
-   "country": "India",
-   "type": "Law changes"
   },
   {
    "title": "CBDT's 2026 MAP Guidance: New Framework for Managing Cross-Border Tax Disputes in India",
@@ -202,20 +578,20 @@
    "type": "Law changes"
   },
   {
-   "title": "UK Space Sanctions on Russia: 2026 Rassvet List",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0pkUDdzQ0NUcDh6QWdLbThIdE9Xb01EdnU3akZvYzJMbS1OQWZiN0E0RzdKWUtBdU54RnVSMVg0ekR0SmlXWG1hekd4S0V1UXNNMHE2bDNRa3BRM2dHNUNBUzZCNE5vYllsS0RqeVBqaTBGSFR3TXdOUE5SbzZ1bGVwS0NRLXVR?oc=5",
-   "source": "CASRAI",
+   "title": "UN human rights chief tells states to act to curb violations by Israel and Hezbollah",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGNnTXNqOUlvS28zNWN5TEVlNi02REFBSzNTZUhBRnNMTHBDXzlLb01tRkZ3TlEyYndwNzVULTRncm9rT1o0WlV3aEs0SER6eWg5elJ0YVgyNWU1SFRfQlZaSmVpTkx1ZmF2cDZFVjN4T2JOWG81VzVZSEx4cTRKcXZtTmxyR0JCYXJBTjViNWlfc0FJTEhwZlZaUk1pa0E5c3pSakNxQk5OM1RhdUptdURpak5FOG9WWG44TXN2S0ZJamlNXzAzVg?oc=5",
+   "source": "Arab News",
    "date": "2026-12-02",
-   "country": "UK",
-   "type": "Other"
+   "country": "Saudi Arabia",
+   "type": "Law changes"
   },
   {
-   "title": "UN human rights chief tells states to act to curb violations by Israel and Hezbollah",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlAwNVFIYVZyT0hjTk9RaVpobG5fMmRfcVZpaTBJd1RTcmFxR1N6WGVqaGI2NlNpckhGRUxkWllyajJBVnJSWFdHZXhVQ2ZKbThvNXNVZEZiWlg1dzg5ZzNoNHJYNEdBTWpNS1lYVUNMa2ZuMV9KQmxMQUlIeEV2UERtLXFkNXotcktXeWNlSmRYRzY1ZGpwcGhOZHBpN1FmRUtSYWFEeEY4Rm45Wi0tZjM4cEo0eFdTTmZyUlJmV1ZDcWlw?oc=5",
-   "source": "The Straits Times",
+   "title": "US Treasury says its moves to isolate Iran’s economy are working",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWhZNmV0V2RFVjFjcDNadm9tYXEtYjZTMjVVSjVUQWM1LUQzNU04ZEhlaEhDZTBXUmJZVU0yZ0g3bEpCRjN6Vk92ak5vZmRvNGdmY3BFVldPVm1PRHFMeGtKU01TTWpvcXJlVnY5dHlhbm5Sc2Z5aFFCSjE3d1A2MzBqTTdUU1RWcjc4a18zZTdwVHFHUnIyR3VOUzdFcm9WMm1rYnpfeXdrWU9rYm80dDQyS1FjOXI4TWlnWNIBvAFBVV95cUxQaWhZNmV0V2RFVjFjcDNadm9tYXEtYjZTMjVVSjVUQWM1LUQzNU04ZEhlaEhDZTBXUmJZVU0yZ0g3bEpCRjN6Vk92ak5vZmRvNGdmY3BFVldPVm1PRHFMeGtKU01TTWpvcXJlVnY5dHlhbm5Sc2Z5aFFCSjE3d1A2MzBqTTdUU1RWcjc4a18zZTdwVHFHUnIyR3VOUzdFcm9WMm1rYnpfeXdrWU9rYm80dDQyS1FjOXI4TWlnWA?oc=5",
+   "source": "Al Arabiya English",
    "date": "2026-12-02",
-   "country": "Singapore",
-   "type": "Law changes"
+   "country": "Saudi Arabia",
+   "type": "Other"
   },
   {
    "title": "Colorado’s New AI Hiring Law Creates Significant Compliance Considerations For Employers",
@@ -227,18 +603,10 @@
   },
   {
    "title": "European Union: Protect the International Criminal Court from financial strangulation under United States sanctions",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYUs3ZFd2V1NOM21ZYm5nT0JSWVZPN21taGlSN0gtTzd0Y1FfcW9IWVlwdExUdFJPN2h3XzltUUNaOS1qWE5WZlY1dGlTRkdIZ1BSekNUWnQ5QXFNQkMzUHFyZHJFWHBLbFJabGVoMVN2aXVWX21ieURTNTRoaHMzUmtkeE12S0Qwem1LbEhMVE5NNVFENjBVVW5OVE9qQVdhYkY5QXRNcmVZMGl6dzh4LUVlcnJyYUtpNS00MzlBVlktUmdEbDdseFBZODd5VENwQmZYNG9iUVBPdlRKQXBzX2xxUm5FTTR1SlFDc1VxT1l3QjZrdTB0TmtBbFBnRlk3MzA2ckRn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMGxMRWZBdWRYYkFpNFdCdVFCTFhMU2MzRVZQQm1Lb0tLZUpieTBQSVZvZ1RoRWgzX21BMTZobnNQWW5DX0hKR2hWZUNIYXNDUjRjTm13bnNjcHBhQ0x1Q1lpM3U2S1FaTU9ZUFR4N3dMMklPT2xWNk9seldDd0Q2SXJQeVV1eXBEXzFaSF9xY3hLVEdTdzhoeklxbmMzWHoybVFHelpmWVBzSFE0clRpT1NNMkFycklSdWk1ZmdpdkRpZTlyM1N4ZGR6X2V2Qmo0dU0yb244VERtUkVxczVNMUxNaG5pajQ?oc=5",
    "source": "Fédération internationale pour les droits humains",
    "date": "2026-12-02",
    "country": "USA",
-   "type": "Other"
-  },
-  {
-   "title": "US Treasury says moves to isolate Iran’s economy are working, vows more measures",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWFrM2MzWUVWSUxMUE5yZVowVVEyM2dKS1AtVGF0eXR4TjI4ZVFraWRRcFg1bUpSRnhjbGlPTFRVNWFSS0F0Si1pVGFiZjJDM05qRjdaaXhjVWFIdjBSUXRkVXVNVUFPRlRldHA0QV9DVDJsWEpLZnc4QmhiOGQtelFqY2tGMW5vZkxabXRCdVVicFAtdVc5OUQwVG04RnYzSVh5SjRmQXdjVmNsOHJF?oc=5",
-   "source": "The Straits Times",
-   "date": "2026-12-02",
-   "country": "Singapore",
    "type": "Other"
   },
   {
@@ -250,14 +618,6 @@
    "type": "Law changes"
   },
   {
-   "title": "UK Student Asylum FOI Data: University Visa Rules",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRDM4VFBBRFJDWjIwT0U1cjVnZnVkaWkyN25hb3JLZ3A2Tmc5MHZCdXhEQjkwNElhck1sRVduUWVmMjJqMlFONUVQYjMyS2toRWFXZ1lJQWtacW04NWVfWmt3VExGNUFFVU1aU2FQenFzNGdfRmgwWFk3U3o0bjZwWnVwZU5KMmV6azRaTXpobF9ELTE0aFM0aFJlSDFjUQ?oc=5",
-   "source": "CASRAI",
-   "date": "2026-12-02",
-   "country": "UK",
-   "type": "Law changes"
-  },
-  {
    "title": "WhatsApp resists India's SIM-binding rules, gets Dec 31 compliance deadline",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ3Jld1VNeTd6NklfdGxvNEM5b3VUaW9Sa3pnWDZaTFFvekMybWtfYi11VkYwbEh6MVV2bmozOTNVakpHbGd1TE1kd3hIQTgzb3F2UEhjQy1XY1hTeEdvSXByb3BkemtzaEM3NGkzSFdNa3lOcEI1TkE5OERKU1dxOENmS0JIbmQtR01QcGFvMmtJTzJYekJSckdZOHdnTko1M2V0OWMzMjJYLW1NMlBuSkpkUU8yajY5aVRqMnRzUGVoOVhybk9QMlU4QUxacXBBOUJyMTNB0gHbAUFVX3lxTFB2S0lnU21mZ1FhSlFUX05uNmtINjFTbXZYbWt3VzlJTFJEVTd3bWFFRWNjRnprazJwTFBONW4wekkxNVhQQTI5MGdoMmdTZlZ2RHkzeDZNVmxJNGx2bnJTYXNMV3E0ZkdveVpGWVlKRGJOWHV6cmNVUXkxYzkwbXBxZzhoQkRYNy1HLXFXWTkxNW0wNk9hdzVVZFdVNUxzRlpfZUtvMXRmZ2R6cDU2ODc1QVc4UFBPeXllVnFOc0VkYUwxMkNYd3BmbUs1WkIyT1RMWG94SUo3UDBNWQ?oc=5",
    "source": "Business Standard",
@@ -266,379 +626,19 @@
    "type": "Law changes"
   },
   {
-   "title": "Jacqui Smith Details Qualification Recognition, Visa Rules and Erasmus+ Levy Relief at UK ENIC",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNakljZUZ5ZGR6SmNsOWIxRHpLRTNpMEhOdnhSc3kwZ0hsaHduV2dsV05VM0pKTklvdWh0TE1VX1VudFRFN3RtLW5aWXBkejN5dTJldU12UjQ2TmswWERqM1NYbUQ1ejJlTGNQRXo0MXRRU2xTZk9MWUIxLVdIU1BUWDN2SFFWc3RaeF9xdkgyZ21BbDhoMGxUYmV3?oc=5",
-   "source": "CASRAI",
-   "date": "2026-12-02",
-   "country": "UK",
-   "type": "Law changes"
-  },
-  {
-   "title": "FATF Removes Four Countries from Grey List, Retains Myanmar on High-Risk List: Key Decisions, Implications and Global Significance",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdEYxQmUyTjNRTEgxX1ZoRW5XWmlfVUUyTTd5N0xPVkVtU3FfcE9MQ0hVX2dGbGZYNEV1dy1qb01LOXotTTZONkg3cEU4NV9ZcXlPMjlXZTNHLW42VHFNTnpXcFVIdDZHSFgxbXZGOHpMNDVpbXFuVFBiMXFLdW5iR0pMUkh5VFNyYzJTSXBFemd0RGJhNzhmenR5ei0zU2pPcTRxVHRwVmN5MUZXQkc1MWdkUGlYOWcxUy1scjc3cVp0a2FNZnFGUTNMdHFJUGd3NDhQeHljbWl0VzZwSVE?oc=5",
-   "source": "Sanskriti IAS",
-   "date": "2026-12-02",
-   "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "US House passes Epstein Files Transparency Act II | America News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOby1sUHVHdHBvRk51OVhXM2JleTZqV2xVcDJpWC1IcGJVc3ljc3FEUm1vOFNIN3ZnQ2tCSEZDVzdLdk9DWmNsRFZqVnp3QXdJSmVvMHNwSjVUeGNXX3FpWFEyMlh0RFpWSS1YUUVNaUFGTzVWeGlpVHJWb3ZiRGR3WWdBdW5Lb2tGRldFb0VWYTVYdw?oc=5",
-   "source": "Yeni Şafak English",
-   "date": "2026-12-02",
-   "country": "Saudi Arabia",
-   "type": "Law changes"
-  },
-  {
-   "title": "US Proposes Dollar Banking Cutoff for UBL’s UAE Branches",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMEJPcE9xMUV2aHpnMWFGMHNVbzBSQUxTN3RrVzZEOVRNUjhKeUwtRnU3RllCZVlGQnk0TE1zVF9OUGhxa0MxVjFxVWlXbTVQaXJfNmxNYmV1QnBlNnJDMlFwS0I3TkhwT0lJU25IZG1VeExhdkZLQlI2M0xZS2wwcWtBc21VVnk5eWZGNHdjUHBjZ0dDb3I2N2lLQVM2UWM?oc=5",
-   "source": "The Defiant",
+   "title": "Minimum Salary Changes Announced",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
+   "source": "Fragomen",
    "date": "2026-12-02",
    "country": "UAE",
    "type": "Other"
   },
   {
-   "title": "$3b money laundering auction: Rare Yamazaki 55 whisky fetches $260k; spirits auction tops $1m",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTAtMzZqQm96VnYtMzRZMnE2RUZZYTc3RTJpUDhLVFhWYURjQmFPSm5HWVZUWDBuQjFkTjZIRUZKT1I3M1pkLWx6UWxXU1ZYTEZ6VmRaQWZIS2ZRN1FTTEdPNmtjQ195RjcwVjgxLVRwVlRJVmtTSWFSZjA1SkpNSVNIRUd5R1dRWnJpSzVzOUV3Z0VGRkJfbQ?oc=5",
-   "source": "AsiaOne.com",
+   "title": "UAE Central Bank identifies anti-money laundering violations at United Bank Limited, considers enforcement action",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbTJ5S1VMWXlDSDd0YVNUWXRNRGxjQVE4dlQzZWMteVE3dTljd1VCV09sMk1xTS1KZzliaWRXYkEtMlRrRE9vaDRLb1FwQnJRRlVodnNGOGFPbFVGOUtEUlUtdmZzRzIzbGZ2V0ZQdkcwemZ5NTF4T3BEcFY2aVJ4Ym5CTjZzbkZsZU82RXQ5cUROano0V0V3d3hLTHAzdENKQWowYjMtTzQyUk1UWDdETkFLX2ZVVUZVV0FxN2IweXRhQ0VDQnFZdW5ySmM2YzdGVGxYdjdtSWtabWJRSkMwWGhobDM?oc=5",
+   "source": "Gulf Business",
    "date": "2026-12-02",
-   "country": "Singapore",
-   "type": "Other"
-  },
-  {
-   "title": "Angola's Top Court Turns Anti-Money Laundering Rules Against NGOs",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xS1Z4ZWFwNjZlbGFvYUxub3JidVdYdXhJVXFXYlNscmVxQXJRcW90bUN3bVN6NjB2OHV1R3gtYVZuNkV3V05tbVBodlNxU1Q2TG10TVdVS2hUSkk?oc=5",
-   "source": "allAfrica.com",
-   "date": "2026-12-02",
-   "country": "Global",
-   "type": "Law changes"
-  },
-  {
-   "title": "Foreign direct investment in Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWdqOF80NDQ0UUI3U2kxSmU1TXI2d01EWWF0X3VyRGVSemVseDhwdDRQVEZaZGItNGpMby00aXdjcFZtUGY1cTk0aG1wN194d2Y4OFE0VWhpd2FRb0loLWNaYi14YlkteFhHRDNySFVXeWVfelNCYmZGNHVHdkNYYW1WY0FzZUJq?oc=5",
-   "source": "Pinsent Masons",
-   "date": "2026-12-02",
-   "country": "Singapore",
-   "type": "Other"
-  },
-  {
-   "title": "BREAKING: FATF places US into ‘enhanced follow-up’, cites gutting Corporate Transparency Act",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMG00TVBBRUlZUl81RTEwU3JPTU5qYTItVVdualNMRmpPSENJa3hTVUwweF84WHVMdFlqMktYTkRlR2twYy1yR045QlBqUGowTUVISUJOWjdWVkpycjJjWF9QMmJaT1dKd244WlBKOUNhcjZib0g0NUE2R29PN0tuSmxZcnVKOTlxdy1fOTAwRVJveHhyQlVNWjBoRkpwMGxUS2RiejVCUlRicENCQllud3huczVySmtYbW9saGdqcERvLUdlWGxoVg?oc=5",
-   "source": "AML Intelligence",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Law changes"
-  },
-  {
-   "title": "US financial crime defenses strong but gaps remain, FATF says",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1laODNpZXJNVlRzcUZYbjk4TDF1RE9OOXFQUk9MTjREOEdGOTlCd1p3YXdGSmRkbmJydUUxR2ZaVjRMZlhXeF9MaUdqallwd0hZMHh6ZTJXbTZycTRyeVNtSUFfOVZPUUIybldiNks3Q3QwdUlmbElvN0lPb2YzbG9NbnQyV3B6VmM4azUwdkhmdTRScThBb1dWYTBoa0JSRTVwV2twLXFndExwQlE?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-01",
-   "country": "USA",
-   "type": "Other"
-  },
-  {
-   "title": "Trump says Turkiye will give up Russian defence systems and get F-35s",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV01PTmVhYURRR2R3TGdrUnkzSnN0Z1hFMEl5OWEyN19TaVJvX3lwRDB4X0NtZVJyTVdVSVN4WHA0Sk9pOHN3UHBYWUVJVkV3dXcwV3U1VzFDSkpHYzNtNzZFM043VEtNNGU3NGdaQUQ4YmFjWVVoR28yTVVMSVlDb1FKTDFqUmc3NW5Kb2xVNHc0VW81TWR1VER5QkljS0RvS3ZXRU01ZXlGX2xsWGfSAbMBQVVfeXFMUFdaOTNUNHFYX0lpQXplaXJqWFRyb1otSGVFQnZqcVpTUTA2ZHpySnE2U3E0c3FhRXFvc1VlNThudGVIaUlKbzFveGJTYy1VWFFlSzVrV0c1OVpMdHNmSV9VX3loSE5sazVBaXR6N1VRRlZJZ0pMUHduUXM0M2lOWU44bjZJZ1Q3Zm9uMDhUMll2Ui1HTUpTN29VM0dQZ1BTdHRqZWJTTVlFR0lsTEdhZDBSVEk?oc=5",
-   "source": "Al Jazeera",
-   "date": "2026-12-01",
-   "country": "Saudi Arabia",
-   "type": "Other"
-  },
-  {
-   "title": "Compliance Essentials For Exporting Food Products From India To The USA: FDA Registration, US Agent And Customs Requirements",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZWlqYWNBMmJrRGZHdDBaZUtVZmhwV1JyazJMTDd5dWprYkdtWG0tdXNyUkZ5N0hwLUk1OXU2S2xZbm1hUVVGaFd1N1pYd1pOZENlMnBpLXdxSklNM2JUSmxIc21DVndsQWNfaGJXbjVhUU9lTDVDdUhFSUlDdFFmc2F3d3Q1RlpIVUVPZ29BQVhJVUtfM29QR0djX3o4Z2dCdGlRc2dWb3pSQjA2cDlOVHd5N3VQUWNOdUIwNmdwTk9neU9FLVBXbVVJVmFRQ2xyMkN0WkpuMGxzcE5sc3BxdGstS2lod0xXbXhIWG95ZFJQN2dCeTNxNnhUYXgteElqT0IwU0ZKQTJOYjRDcmxQYzV3?oc=5",
-   "source": "Legal 500",
-   "date": "2026-12-01",
-   "country": "USA",
-   "type": "Other"
-  },
-  {
-   "title": "US State Department Praises Singapore as Model for Trusted AI Data Centers Under Chip Export Rules",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDdfUVRKUmtUMllzNmU5c2JWZXJWcldQa0tmczN0TVBSYmt3TGZBaTFxUWowWm9GZWNBQTdqRnlxNTd6S21TUFZsWGxtcG5Md2pNSkRabUtmUjNMc1FJR3NGX01ud1Rpd2pVUmp2Z2ZndXJIRnpQdXlqbEl4dzVuZXpmTVFQTWs4ZkpsTlpLQ0pQUS1C?oc=5",
-   "source": "CASRAI",
-   "date": "2026-12-01",
-   "country": "Singapore",
-   "type": "Law changes"
-  },
-  {
-   "title": "FATF Flags US Gaps on Dirty-money Defenses, Puts It Under Tighter Follow-up",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFJuMXUzRVhzRmN5Wk55bDVSSTZLYjh5cFhhV0Mwb21DSnJ6Z1ZQYXBzQ2JNbVVsM0dTU0NRWmlrYlpKRkk3R3NyQVlyZTZwdk02cnBfN045dV9FbE9WT2RXZTZQUlJMMVI3YnVXQ1JsNUpoZ1NxbXpmTXZ1UlFIYlpqUXJtOHJRQ0JSZHctYTR0dw?oc=5",
-   "source": "Briefs Finance",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "UK Export Control Regulations 2026: Key Changes",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2t0SUlnNWx0VlpkUXNEXzRsS1hHcXRnS1NtM0pHc0dIUmJmejAyc0MtN3ZfcjNmdzIyWEZQaWo5UnZ6Ymp5VDZxQXR5MGpSMTcwbmI4c1pKM1N6SmFBZ054aDNFUkswNUVlUjRKU2Z2US1UYVRJUWluVHhpaUdHN2RQR01GWk15MGZ6dWdkLWU5SFJ5X1c1Vk1xdw?oc=5",
-   "source": "CASRAI",
-   "date": "2026-12-01",
-   "country": "UK",
-   "type": "Law changes"
-  },
-  {
-   "title": "UPDATES: US War on Iran, Day 278 — Amid Sanctions, Iran’s Bank Sepah Collapses In UK",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MU25sOWNTd0Fqa3J1SHZpNV8zVUNHTWpCQWFTMURFcTVCM3JpQ2lldTd3T2JfOFViaDZ1dExyQm5TRzMzaTdpelBCWFB2V2lfQ0lCWlZvNnJoVEJta1ZTTTRXb2dseDMzU2lqYUpLOV90RWtxSDN1RUk5aw?oc=5",
-   "source": "EA WorldView",
-   "date": "2026-12-01",
-   "country": "Saudi Arabia",
-   "type": "Other"
-  },
-  {
-   "title": "IMCTC Begins Implementing Strategic Counterterrorism Programs in Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSbzVneHFDN21kUHgyaTRhay1jNmVaLVRMM0pxUHg4Z0xUUkdMSGFHLWlUbVM2NDFpaF9CLU9SNnZfZVZweWpod2FR?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "ANCA Condemns Trump Plan to Lift Section 907, Rewarding Azerbaijan's Ethnic Cleansing of Artsakh Armenians",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakYzYnNPQlF2SGtYaWJGRDBROHVoUTQyZ1R3V0dKQkg2ckZfNnd2ZHczWm5kekJhUXVCdXMyTERzak1nRWxqNUlSY3pRYWZLNWkwWHhZUHlxWjROSkp2RktPaTZuaC1DcFB5ZWQxYUs4NkhmM3BqSTQ4WlVUeFpUVWxmMGlZd0pYYmR5cnB2akZXTWNFY1ZPbm5oSkU2Q2NVVTYtQ0JjVXY2czZ1UU84cThETF9UaWhyMjVsWmtZVnE2MTg?oc=5",
-   "source": "Asbarez",
-   "date": "2026-12-01",
-   "country": "Saudi Arabia",
-   "type": "Other"
-  },
-  {
-   "title": "Banks See Red Flags in U.S. Requests on Venezuela Money Transfers",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkEtRzhuRVhSRWg3cVhQXzNNVFZtVXptd05OZDJZSU1Vck1xeGVZa04yWmxGN1pYZVB6cDRuRmgyR3B1REtWbWRmUk03cWVyN3R0akYwNGlXa3ZiQ1drdlFNNkN1SGdzbmdiN2NnUTcyMUs3dlVZNGFWb2N6b29XMVEwa2tnM3BzdFE?oc=5",
-   "source": "The New York Times",
-   "date": "2026-12-01",
-   "country": "USA",
-   "type": "Other"
-  },
-  {
-   "title": "The Fourth Domino: America Becomes AI's Compute Gatekeeper",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nczl5MXlBMUkxYXhHQzRVN3kyYnJGbmNUYm1OSDhfdGFfOHNEdFpMN1dkLUViWGRWSlJ6ZEVRRUpsVXRPMXZLdUV1RzBkNGtjODNXZnlETUF1VVdOeW1uaExBa3Q1NkdrZFBubzZuMA?oc=5",
-   "source": "Counterpoint Research",
-   "date": "2026-12-01",
-   "country": "Singapore",
-   "type": "Other"
-  },
-  {
-   "title": "Norway steps up fight against corruption and financial crime",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHZmZDZYSEtMNVhZOTZWbzFadTdMT3ppT05OM2g5U0RyNk9ONlZ2R2cxN1E2LUQtd19IYXJZR0VfM1JUTWJBWFZWNTF5UlRiSng2TnhuZmx4OUZueE9SY1g1VDU0Sjl3Q2h5dUZwRU1fb0taV05DUXlFaUxQcEgwdHB2MEE0MGpzS0Y2Zl9qQjEtNzdmQ0Q4dUctWkZQMUNMNDBlbnJMdWxfYTg4OEtRXw?oc=5",
-   "source": "Regjeringen.no",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "EU considers new West Bank sanctions over extremist Israeli settler arson attacks, Italian FM says",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtV3NjanhHbzZvTjJ0QUdOdzBlcHJ3ZlA0ak5rNElNcXZtcGl3bzFnRnREYkthRXkyd3pTcXpJUkRWSWl0bWRUd1ltUEg1S1J4QTdNTGVxSC1RdW1s?oc=5",
-   "source": "The Jerusalem Post",
-   "date": "2026-12-01",
-   "country": "Saudi Arabia",
-   "type": "Fines"
-  },
-  {
-   "title": "ICC Judge Loses Access to Funds in UK Due to US Sanctions",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWk9wWWhpd0pnSG14SzFhaEN2ZkZETVFTai1vcXRIVmtNSlpWdGd6cmlwR2dUVllqTDl1aWpPVjJTN0hVV3c5R1dORTQ1UkhJck1sVHVtb1VDeUpablYzaFdmZ0p3TnpPaEd5dDVXTHk4MThoR3dyQ0hfM3ZiU0FlOUZVc1FIcFREQ2Y4MWVQQlpDbTN0dWxCSQ?oc=5",
-   "source": "Novara Media",
-   "date": "2026-12-01",
-   "country": "UK",
-   "type": "Other"
-  },
-  {
-   "title": "Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOend4eFhWWTdkT2hCMDcxZVVhdVdjOFAzbmRnNXJuMGIxaENwdjd2MVVPNEZVaTlxbGkxQ25xSFMwSzRab040WHU2aXN4aVd0YkJUNm01bXB4VHgxMlBNUUJrcG4zR3Y3UE5DR2N1SEYwUXl1SldRckNCVDV6cDY2cFE3ZVAxckg2d3BESA?oc=5",
-   "source": "The New York Times",
-   "date": "2026-12-01",
-   "country": "USA",
-   "type": "Other"
-  },
-  {
-   "title": "International Watchdog Details U.S. Backsliding on Anti-Money Laundering",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aWjN1cEh1TGxLZndYYktPLWFrLTJCZzNBZzA1SzQ4MWpvdXdlWjdBajZ5TVhBTjgzWXUybHdfVl9FWXdfS0Uxbno1c0JJVTJ6bmJYeWJva0RNNDFESU9HeTdONA?oc=5",
-   "source": "The FACT Coalition",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "Why have international student numbers fallen so much?",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZC1Mc21yUWVHMWVSZTJxdVZ4M1NMdEpRZFBiSkQzTF8zaHVSWHdvQmRRRm9SUndYYndqeXVkNFJHR3R0LVlqY2pCWVJ4aUN0Y015VVh4VVZBN05DUnVacFJwYWFTc0JGd1ZZMUd3YXpCbF9WSFNLcm9HM1d3a1lTMGZ3?oc=5",
-   "source": "UK in a changing Europe",
-   "date": "2026-12-01",
-   "country": "UK",
-   "type": "Other"
-  },
-  {
-   "title": "Ticket touting to be banned as Prime Minister accelerates law",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM3BYLVQzb0REVzB0dDNMelNyLVNNNkVEcmlJTEowT1hMMjB4WHJhWjQ4MXlJQ080djdIdmpaalRKTXNkVUh3cGFQQXdGemFOWGxSUHg3amx3cDl3aU9VWVQxXzYwMkgwLXhQMmNVeWoxS0VpZVVicHJZQ1lKdlJMbEd2bzVhd3RkUmhxTW5uallUWlY5UmFCMzZ1RnA?oc=5",
-   "source": "GOV.UK",
-   "date": "2026-12-01",
-   "country": "UK",
-   "type": "Law changes"
-  },
-  {
-   "title": "Foreign sanctions and pretrial enforcement in India",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FVTl4WDJpVV9VMEs5b1kwS2I1LUxhbDMtd0FkYmRFdmZBazhjRWZiazh0Mk9VYklwYWpURmRtZlZiN29qVFpmRnVkLU9IY2tKcU5MRm9mOUI1R0Y3ZkhJQ2lB?oc=5",
-   "source": "Law.asia",
-   "date": "2026-12-01",
-   "country": "India",
-   "type": "Fines"
-  },
-  {
-   "title": "Banco de la Nación Argentina taps ThetaRay for AML systems",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNenFrZDFIakJlX0tRdFpyYmVfZDhFSS1pY2xVSUtiLVF5TjFsWWNtdXNhWk4wcXMwcWg2dVMzMGZhWFc0SjdUNnVSMDBFRkEyNGlZLXNaaTFWQmY0N3hVclphX05MLWZjNl96bUhmNGhwcFkxVFBBNDVxVmlvQ0tESy1HcWRfaDV0aVJBendTVEdvVUE3V1h5WG9GOWJjRWhNYy1mRVNFUzNzY2Z2QkxTcjFkOG94R2VD?oc=5",
-   "source": "The Paypers",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "EV charge point reliability target missed by two-in-five operators",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanM3QThVRTNsdHVyOWYySXpFSGVZRWwzZnB4ODZ1QWdub0N3bjR5MVNDZkZsRlVGaFQwb2N2bm9rcnE5ZjN4MFdDelVCdWRtVmpxMGlpRWtZdW80WHB0TGVZdUM3UjN2TlUxbTJXQlFhcWs5SE9JU3Z5N2NXeDFlRzkwZTlMUU5yVGstNnRnTl9HTW4wT3JxYjBtalJBeWhF?oc=5",
-   "source": "Fleet News",
-   "date": "2026-12-01",
-   "country": "UK",
-   "type": "Other"
-  },
-  {
-   "title": "UN Watch Links 50 UNRWA Alumni to Hamas as UN Weighs Reforms",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHBHclJ3UTBVWG5lUkpRU1lzV1Myc1JqQXdVbGJMX1JDNWl6SmlkSjg0MFE1bUl2azlnWE8tVlI5TlJVU3RiTHhxQWY3U0kyeE5rZW9iVDNrb0k2d0FHSVNYSmZoamtDZDY2ZG5sT05mRXVuWVhYdGZhdDB4Q1dXQ0E2cTZBZFNx?oc=5",
-   "source": "Mirage News",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "Dubai’s FX Brokerage Boom Meets Saudi Arabia’s Regulatory Shake-up",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLXZyWm1TbGFNNGU3UU5XelNzeFYzZ1UxT3NZSE5SYWt2Tzg1d2VCcGpvb1lMVC1mM1ZZREdPZmhoWmJDZkMxZ293T2NsZjR2SXR4SllXUjFsVHgtQm5TSnp4c1lod0w4VU50enNQZEhubHRVR2hrU0ppdS00cXM2RzItRXkxNUhzUzlVaWQzUWRYeVFYVFFkbVRBaWx4RVJNbTZFZ2ZtZWp1d1Y2SzJsb25zelNBaFpvWVFadEZyQnkyZG9iR2h1Y3NCdw?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-01",
-   "country": "Saudi Arabia",
-   "type": "Other"
-  },
-  {
-   "title": "Angola’s top court turns anti-money-laundering rules against NGOs",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTFBMmpwYkJ0UDhqaEJlRlRBT2o1NWVCU084UXllOUwwU3hmbXU5S3ZoNWFKQW1JWV93V080WG1CRTREMXl0R3dybmhsYUYtYWsxcm12Z0lNRE9Ec09XOWc2VnpfSXVIeVhyZUdmVzM0OVhBYXBDSWYwWnJqUldRUVRkanY3NDdxUXN6WXdUSWpYRGpSbktXdUNTODBGQm9IdXlFcld6QWFTWWM?oc=5",
-   "source": "News24",
-   "date": "2026-12-01",
-   "country": "Qatar",
-   "type": "Law changes"
-  },
-  {
-   "title": "Qatar continues efforts to revive US-Iran negotiations, spokesman says",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wOFp3SWg2VlVMUGFsR1o0NVdwb0tQN3d4TzVsdlNEbFRQQ1BDV2txb01UUUxINC1NSDNkOV9HMHRwTU95MGstQWN2NWpBeW5wQmc?oc=5",
-   "source": "Iran International",
-   "date": "2026-12-01",
-   "country": "Qatar",
-   "type": "Other"
-  },
-  {
-   "title": "Nvidia signals new stance in Washington ahead of Huang’s testimony today",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1Nhak5OWWJVdzliNDZZOW9pTnY2bnplLS1rQWxrd1M3V1FPc1BqdVdIdnJRbGlOc0xhaUFpMnd3Tk8zVkJzUTQwZl9YS3k5MVBfWnJYSnIyeHZUNFpYOEJ2MDE5ZEVmdlctZ2toOW9uOUVhZHZtX2FwclI2Y0NOSUdvWTFPTmJ2NkRzZ2FzMVBqZTdJakRtOF9sRm4xZ05mNmNjQk5NUEFYTUo0eXIzUWEyQ0xNWG9lRzhGSw?oc=5",
-   "source": "The Peninsula Qatar",
-   "date": "2026-12-01",
-   "country": "Qatar",
-   "type": "Other"
-  },
-  {
-   "title": "CIMA urges simpler UK corporate reporting rules to spur growth",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUNfRWNKbHYyQ2xUNlBGaDB1YU91eFg3XzJSS0lycHhINWZCZDFJTUpLUnhvMFhwVktXWHpPSHdvOWZucG9zZTEtY3F6T1YwQjNHQ2JwaVZ1cUpERlJ5UkdlcnZTTWl0NXV5UmdySU4yRjhISEpGXzNZRU9PZ1htaER3ckNfZ1h3XzZIaldBRThybHRwN2l2WE9tZFhDSGo1R2ZZVDA1LTE?oc=5",
-   "source": "The Accountant Online",
-   "date": "2026-12-01",
-   "country": "UK",
-   "type": "Law changes"
-  },
-  {
-   "title": "Angola’s top court turns anti-money laundering rules against NGOs",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmMxVXBkSW9hdzJtVDBPMEI1ZXh0WldzMnRzVFZrRWU1bTVILTlXSVZ2RXc3QkRzcDdYQWk5RGkzYXdCbmVyWXhwOFFqWmZQTE55QU9TRzBOcWtUaDdnQmdkRkJ2eXpjcEM0YVRPV0hsYmM4NmRkU0prN2VtYWRnTldZcEYyTlBRVDhSR1lobnJRSXZCUl9BSE9fTVlhQQ?oc=5",
-   "source": "ISS Africa",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Law changes"
-  },
-  {
-   "title": "Golden Visa Basic Salary Requirement. New minimum basic salary requirement for Golden Visa applications, effective immediately",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSE1pQXotZGZfVDZmRHpOVUdHN0VFOHpLZ2pUY3BoQ28yM0RYZDkweXNuZDNYenNpcWFKMTFnaUNJcHdvWTN5LUtSUWJsM1BWVzF2c1Fvd3M2THg3aXVPZkZxR2tWc2cya0x4WHptNzNtUDA5cXplZXpVLWNqd1BFUFEzaUNNQ2h1VjJVMWVsVzRkS2ZWY0hSSkFqWEI5TWJiX1RIaVZqN21GWTZWU0I5MVg1YnpvbVNkdEdaWnd2U2tpSHg1OUtYWkZ0Y3h5LUJXclBVX29VbXFvNW1kcnpUejM3VkM?oc=5",
-   "source": "Newland Chase",
-   "date": "2026-12-01",
    "country": "UAE",
-   "type": "Other"
-  },
-  {
-   "title": "Qatar names 4 things that make clothes unlawful to wear in the country",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16MjVEVS12amswNjM5MGxqOURUMVlaMDNIOEVzZktnYWEweVQ4OFZXb0ZwTWxvbHFjekZMUldLbzJPUDR0WjctWjNwOFFMQTFIV1dxcHh3bXdIcUVDQ2FaTHEyb3o5N05WQkJlUWVxVEVBZVY0TEd5THZR?oc=5",
-   "source": "Legit News",
-   "date": "2026-12-01",
-   "country": "Qatar",
-   "type": "Other"
-  },
-  {
-   "title": "Q11: Will Freeports Simply Cause Businesses To Relocate From Other Areas, Rather Than Generate New Activity? (Video)",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYV9lM2tBX1ZCbUlHbzRFaW9pZjZMT28xVVFMQkNFUk9PSzl0bXNLR003ZWNlYTR1Y0hCMmNqRF9MNFJndnpJdkVtODVrbHc3bWkyeWhBTWpIMlNtOUpHbFNwSHRPMDhkaHlVbVQ0cFBHd2t1WXhGTkxIVUstNE5sS2FPQW13U1pRdkMwWmQzUTdqZ3BZb0s1QW4zRHlFUFRPN01lNVp6dDc5bm5SQXpVbHk3OUp0Q3BTVlF2d1hISDlSVzRIWHFoeUJ0QWdoU0NORnpqa01wdUxTcnBwZ0Z0ajltMEs0N0EzQ3VReGR5U3k4ajRLcWZXV0psdnhtYXRqUWEzcV8zTVA3TzFVcUw0?oc=5",
-   "source": "Legal 500",
-   "date": "2026-12-01",
-   "country": "UK",
-   "type": "Other"
-  },
-  {
-   "title": "FATF Evaluates US Cryptocurrency Regulation: Both Praise and Criticism Received!",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nNmhwWDJvVGw1cDVJdzRkT3ZuanNSQTR2ZExXeTU4S3pmd2txNDRiTi1MQVRuZ29MZU85YlZBRGVISjRkUFZJc09WaHVzTWMzQ0ZBTUtB?oc=5",
-   "source": "Cryptonews.net",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Law changes"
-  },
-  {
-   "title": "DPDP Act Compliance North India: A Founder's Budget, Timeline and Operating Plan",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFpMbWdVc0kyWGdxSXJfTE4wbDBmUm1iUjJ6dGxYRW9MbHdWSWQ5Q1FCVExTQzFQUmNtNW9Lem4tOUstVU5WYnhJMjZrUHF6YjRrMS1OTWpsQ3BJeGpwMlI4NVBUaGkwSVRJTGRjMEZCcGFKUVlIWWl2MHJKYnVIVnlSLTIxMGdkLV8wU19rOA?oc=5",
-   "source": "Global Advisory Experts",
-   "date": "2026-12-01",
-   "country": "India",
-   "type": "Law changes"
-  },
-  {
-   "title": "Toy store employee pleads guilty to wrongfully redeeming 23 million Changi Rewards points worth $116k",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlfN1Q2eEI1M1JzaDZyVmFXUzRtaGpaS1NWSDFuVDRKNW9xU2diWkpITHVDbERIaVhtV3JHX0lORkJtSUdMWXNLT3N4TVJzS0k4MHhodTl2QW5vM045N2RFeWlfemdmT01OR1Q3bHZWcTlrOUc4bVVKVGVoMmJFRmctWktMSFBRNjFmSGlHTUQ4b00wRm5CY3c4Y240WEd1cjZ5UndrNjk3dkppSmVmaUVSZXFCSEZ4Y3BUeDNOWmplOE5NZmFqUXQzRTNlN01CLVE?oc=5",
-   "source": "The Straits Times",
-   "date": "2026-12-01",
-   "country": "Singapore",
-   "type": "Other"
-  },
-  {
-   "title": "Pakistan urges full compliance with Gaza ceasefire, international humanitarian law at UNSC",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajFQT2lFZkRfV19GWjFGcTQzUkwtOEhCNEwyVFZ0VHpYeWpXTmtTOXdxYXNrUVpfR2ZNTHRMVWtUd2VmUTlMN2Y1NXUzS25KWFd2V0ZJV25qMzZ4UkVpN1MtRjBlMGtqMGpsUm9kTDdTdGtwdkFPRXZrS2dyS0xnc0d4Qnc1TjdVekMyWmJ4TENxZnV4b2JGR0wwZktjWDBlR2JMREotN1laYmc5ajViS3ZnWkExUldBT3ljTng5OTFUYkRx?oc=5",
-   "source": "The Express Tribune",
-   "date": "2026-12-01",
-   "country": "Qatar",
-   "type": "Law changes"
-  },
-  {
-   "title": "New findings shed light on Hamas-UNRWA ties",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFNGY3cEtmSHlDanFsc2lLallVd1FBU3hyY1lHZnpwTTZma1NDRWhUcTRXckNoa1lkdXpmTVUzX2FuWWNGdW11cGVkbTlGNHY1dkdiUUVXczhSUQ?oc=5",
-   "source": "Israel National News",
-   "date": "2026-12-01",
-   "country": "Global",
-   "type": "Other"
-  },
-  {
-   "title": "Commercial Lawyer Salary: What a Saudi Hire Really Costs an Employer in 2026",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRU9LNEJQRmhVVnA3dU9ydURlVl9PZFlINHJQN3lVSGg2TmF2ZU0xYTVvbXh6VkQtc1hNWTdzbjlIa2x2M2lrdlRteXk2bkkta0pwVTF5WFk3SVpoY2tWOWdLbG1aU3BXLWM2LUpib0pDTVpEenVjTi1qcmpybERkVGFOeHBQNklSMlhoSHVtTGY4UHVp?oc=5",
-   "source": "Global Advisory Experts",
-   "date": "2026-12-01",
-   "country": "Saudi Arabia",
-   "type": "Other"
-  },
-  {
-   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
-   "source": "U.S. Embassy in Singapore (.gov)",
-   "date": "2026-12-01",
-   "country": "Singapore",
-   "type": "Other"
-  },
-  {
-   "title": "FACT NSE:FACT LODR Non-Compliance Fine Board Response",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0pWX1k3LTNNNG84M1ZsYmNRMEJsdjdBOVdpVDgzemtkTU1OZmlxbFd0dWRweE13UWxTN0ZTd2tMallfWU5YVDdwcnhtXy0zN01ZaFlRb3NoVjV1V2R1dDAyZWtIbFlYWXdzd3ZsazdlbXdZMU9BR0dUMzJfb3l4VThjX29iTU9fNGNRZTc2ZkU2WUFyZHdIbnJZV1ZwUVNtWkNUa0VVN0V5WkZpOGZnckJWZw?oc=5",
-   "source": "Kalkine India",
-   "date": "2026-12-01",
-   "country": "India",
    "type": "Fines"
   }
  ]
